@@ -1,0 +1,14 @@
+Kan|CL|CP
+Bartoszewicz|0.2|0.7
+Biejat|0.7|0.2
+Braun|0.1|0.7
+Hołownia|0.7|0.2
+Jakubiak|0.05|0.9
+Maciak|0.35|0.35
+Mentzen|0.15|0.7
+Nawrocki|0.05|0.9
+Senyszyn|0.8|0.1
+Stanowski|0.4|0.4
+Trzaskowski|0.9|0.05
+Woch|0.1|0.8
+Zandberg|0.6|0.3
